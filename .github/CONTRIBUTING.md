@@ -1,7 +1,6 @@
 # Contributing to `jul6art/agent-skills-for-symfony`
 
-Read the [README](../README.md) first: it says what this project is for. The design is in
-[`docs/specs.md`](../docs/specs.md) and [`docs/adr/`](../docs/adr/README.md), in French.
+Read the [README](../README.md) first: it says what this project is for.
 
 ## Before you open anything
 

@@ -15,7 +15,7 @@ while IFS= read -r skill; do
     grep -qx "name: $name" "$skill" || { echo "FAIL $skill: name must be $name"; failed=1; }
     grep -q '^description: ' "$skill" || { echo "FAIL $skill: no description"; failed=1; }
     [ "$(wc -l < "$skill")" -le 200 ] || { echo "FAIL $skill: more than 200 lines"; failed=1; }
-    # Generic only: no package, project or path of the author. See docs/adr/0103.
+    # Generic only: no package, project or path of the author.
     if grep -niE 'jul6art|/Users/|/var/www' "$skill"; then echo "FAIL $skill: not generic"; failed=1; fi
     # Each skill has cases where it must fire, and one where it must not.
     fires=$(grep -lE "^tags: \\[$name, positive\\]" plugins/symfony/evals/*/prompt.md | wc -l)
