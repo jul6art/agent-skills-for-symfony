@@ -1,0 +1,37 @@
+{
+    "name": "jul6art/agent-skills-for-symfony",
+    "type": "library",
+    "description": "Agent Skills that give a coding agent the reflexes of a senior Symfony developer",
+    "keywords": [
+        "symfony",
+        "claude-code",
+        "agent-skills",
+        "ai",
+        "ai-mate",
+        "dev"
+    ],
+    "homepage": "https://github.com/jul6art/agent-skills-for-symfony",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jul6Art",
+            "email": "admin@devinthehood.com",
+            "homepage": "https://devinthehood.com/"
+        }
+    ],
+    "suggest": {
+        "symfony/ai-mate": "Installs these skills for any coding agent, not only Claude Code",
+        "symfony/maker-bundle": "symfony-entity generates the migration, the CRUD and the tests with it",
+        "jul6art/crud-bundle": "Another generator that symfony-entity finds and uses when it is installed"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "0.x-dev"
+        },
+        "ai-mate": {
+            "skills": [
+                "plugins/symfony/skills"
+            ]
+        }
+    }
+}

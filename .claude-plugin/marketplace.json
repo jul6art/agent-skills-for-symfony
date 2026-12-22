@@ -1,0 +1,17 @@
+{
+    "name": "jul6art",
+    "owner": {
+        "name": "Jul6Art",
+        "url": "https://devinthehood.com/"
+    },
+    "metadata": {
+        "description": "Agent Skills that give a coding agent the reflexes of a senior Symfony developer"
+    },
+    "plugins": [
+        {
+            "name": "symfony",
+            "source": "./plugins/symfony",
+            "description": "Configuration, field writers, entities, deprecations and bundle releases, checked against the running application"
+        }
+    ]
+}

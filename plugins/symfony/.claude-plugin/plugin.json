@@ -1,0 +1,12 @@
+{
+    "name": "symfony",
+    "version": "0.0.0",
+    "description": "Configuration, field writers, entities, deprecations and bundle releases, checked against the running application",
+    "author": {
+        "name": "Jul6Art",
+        "url": "https://devinthehood.com/"
+    },
+    "homepage": "https://github.com/jul6art/agent-skills-for-symfony",
+    "repository": "https://github.com/jul6art/agent-skills-for-symfony",
+    "license": "MIT"
+}
