@@ -1,0 +1,28 @@
+name: Feature request
+description: Something agent-skills-for-symfony should do, or do differently
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you working around today, and on what kind of project?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: The request you make to the agent, what it does today, and what it should do.
+    validations:
+      required: true
+  - type: dropdown
+    id: standalone
+    attributes:
+      label: Does it need another package?
+      options:
+        - 'No'
+        - 'Yes, as an optional integration'
+        - I am not sure
+    validations:
+      required: true
