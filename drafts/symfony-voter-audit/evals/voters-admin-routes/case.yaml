@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: voters-admin-routes
+context:
+  scaffold_script: setup.sh
