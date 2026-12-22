@@ -6,7 +6,7 @@ Agent skills for Symfony: Markdown and evaluation cases, no application code. Pu
 
 - **Generic**: practices documented by Symfony and its ecosystem, nothing else. No name of a project, a client or a person.
 - **Standalone**: no skill needs a particular package. It looks for what the project offers, then falls back to Symfony.
-- **Measured**: a skill that does no better than the agent alone is not published. It stays in `drafts/`.
+- **Measured**: a skill that does no better than the agent alone is not published.
 - Everything is in English: skills, documentation and commit messages.
 - One intent per commit, [Conventional Commits](https://www.conventionalcommits.org/).
 
@@ -17,7 +17,6 @@ Agent skills for Symfony: Markdown and evaluation cases, no application code. Pu
 | `.claude-plugin/marketplace.json` | the plugin marketplace |
 | `plugins/symfony/` | the skills and their evaluation cases |
 | `plugins/symfony/evals/fixtures/` | the synthetic project of the evaluations: its traps are deliberate |
-| `drafts/` | written, not proven yet |
 | `composer.json` | for Symfony AI Mate only: there is no PHP code to load |
 
 ## Before a commit

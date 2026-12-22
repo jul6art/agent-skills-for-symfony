@@ -26,7 +26,7 @@ One more request per skill asks a general question where the skill has nothing t
 ## Not published
 
 `symfony-voter-audit` scored 100 % with and without the skill on Sonnet, and 100 % against 94 % on Haiku: one check, in one run.
-That is not a proof. It stays in [`drafts/`](../drafts/README.md). It was loaded with the others during these runs.
+That is not a proof. It is not published. It was loaded with the others during these runs.
 
 ## What this does not prove
 
