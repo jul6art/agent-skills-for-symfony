@@ -1,0 +1,2 @@
+acme_retention:
+    resource: '@AcmeRetentionBundle/config/routes.php'

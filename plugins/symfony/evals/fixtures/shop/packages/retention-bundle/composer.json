@@ -1,0 +1,15 @@
+{
+    "name": "acme/retention-bundle",
+    "description": "Synthetic third-party bundle",
+    "type": "symfony-bundle",
+    "version": "1.0.4",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\RetentionBundle\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,7 @@
+# Written by grow.php and Composer, see install.sh
+/shop/.phpunit.cache/
+/shop/src/**/Catalog/
+/shop/src/Migrations/*
+!/shop/src/Migrations/Version20260101000000.php
+/shop/var/
+/shop/vendor/

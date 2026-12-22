@@ -1,0 +1,11 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+
+    App\Import\CustomerImporter:
+        arguments:
+            $mappingFile: '%kernel.project_dir%/config/import/customers.yaml'
