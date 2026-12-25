@@ -26,11 +26,14 @@ One more request per skill asks a general question where the skill has nothing t
 ## Not published
 
 `symfony-voter-audit` scored 100 % with and without the skill on Sonnet, and 100 % against 94 % on Haiku: one check, in one run.
-That is not a proof. It is not published. It was loaded with the others during these runs.
+That is not a proof that it helps, nor that it does nothing: a small effect would not show here, and its cost per run was not
+recorded. It is not published. It was loaded with the others during these runs.
 
 ## What this does not prove
 
 - Few runs, few requests: read the large gaps, not the small ones.
+- "No difference" means "no difference these runs could see". A skill that changes one run in ten shows nothing in six runs
+  about half of the time (0.9^6 = 53 %), and in three runs about three times out of four (0.9^3 = 73 %).
 - The cases and the skills have the same author, and the skills were corrected after a first round on the same cases. A real
   project will differ.
 - A capable model on a small project often succeeds alone. On a first version of the shop, with some twenty files, almost every
