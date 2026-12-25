@@ -30,7 +30,8 @@ It checks the manifests, the header and the length of each skill, and that no sk
 
 1. **Generic only.** A skill teaches what the documentation of Symfony, Doctrine, PHPUnit or SemVer supports. The habits of a
    person, a team or a company do not belong here.
-2. **A skill must earn its place.** It comes with evaluation cases, and does better with it than without it.
+2. **A skill must earn its place.** It comes with evaluation cases, and the agent does better with it than without it: a
+   higher score, or the same score for a clearly lower cost. One check that moves in one run is not enough.
 3. **No package is required.** A skill looks at what the project has, and falls back on Symfony.
 4. **A skill ends with a check**: a command, and what it must show. Every command it names has been run once.
 5. **Under 200 lines.** Details go in `references/`, read on demand.
