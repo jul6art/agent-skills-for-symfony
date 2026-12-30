@@ -1,0 +1,9 @@
+# The identity sheet of the project.
+# Where its state and its documents are kept: "repository", with the code, or "local".
+documents: repository
+name: agent-skills-for-symfony
+remote: https://github.com/jul6art/agent-skills-for-symfony.git
+branch: master
+documentsLanguage: en
+conversation: fr
+license: MIT
